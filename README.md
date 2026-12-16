@@ -30,12 +30,31 @@ I bridge design and development to create responsive, visually refined and maint
 
 ## Selected work
 
+### Website projects
+
+| Project | Project focus | Explore |
+| --- | --- | --- |
+| Sahana Systems | Enterprise WordPress rebuild, modular ACF sections and interactive UI | [Live website](https://www.sahanasystem.com/) |
+| BIM Services | Corporate website design and development | [Live website](https://bim-services.us) |
+| Aorbis | Product discovery website | [Live website](https://aorbis.com/) |
+| PayApps | SaaS marketing website | [Live website](https://www.payapps.ai/) |
+| Aerocraft Engineering | Engineering corporate website | [Live website](https://www.aerocraftengineering.com/) |
+| Deurco | Industrial website | [Live website](https://deurco.com/) |
+| The Parterre | Hospitality website | [Live website](https://theparterre.in/) |
+| Aakar Infras | Construction website | [Live website](https://aakarinfras.in/) |
+| Loombastic Studios | Creative e-commerce website | [Live website](https://loombasticstudios.com/) |
+| Infosahay | Nonprofit and social impact website | [Live website](https://infosahay.in/) |
+
+**[Explore the complete portfolio — 12 website projects and 5 previous UI/UX projects →](https://github.com/Shakeel-534/portfolio)**
+
+### Recent design & development prototypes
+
 | Project | My focus | Explore |
 | --- | --- | --- |
-| Sahana System | Enterprise WordPress rebuild, modular ACF sections and interactive UI | [Live website](https://www.sahanasystem.com/) |
 | Indian Punjabi Bazaar | Animated, responsive homepage redesign prototype | [Existing client website](https://www.indianpunjabi.ca/) |
 | Top Star Driving CRM | Desktop and mobile authentication UX prototype | Case study in preparation |
-| BIM Services | Corporate website design and development | Case study in preparation |
+
+Sahana has a confirmed case study. Other website listings are showcases; detailed roles and technical stacks are documented where confirmed in the portfolio.
 
 Client source code remains private. Public showcases will contain only approved project materials or independently created examples.
 
