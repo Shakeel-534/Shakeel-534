@@ -47,6 +47,7 @@ My work includes responsive website design and development, Figma-to-WordPress i
 
 | Project | Project focus | Explore |
 | --- | --- | --- |
+| Pretty Care | Recent website project | [Website](https://prettycare.in/) |
 | Sahana Systems | Enterprise WordPress rebuild, modular ACF sections and interactive UI | [Live website](https://www.sahanasystem.com/) |
 | Greenfields Real Estate | Real estate website | [Website](https://greenfieldsre.com.au/) |
 | BIM Services | Corporate website design and development | [Live website](https://bim-services.us) |
