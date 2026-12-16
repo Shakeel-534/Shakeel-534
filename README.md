@@ -36,10 +36,6 @@ I bridge design and development to create responsive, visually refined and maint
 | --- | --- | --- |
 | Sahana Systems | Enterprise WordPress rebuild, modular ACF sections and interactive UI | [Live website](https://www.sahanasystem.com/) |
 | BIM Services | Corporate website design and development | [Live website](https://bim-services.us) |
-| Aorbis | Product discovery website | [Live website](https://aorbis.com/) |
-| PayApps | SaaS marketing website | [Live website](https://www.payapps.ai/) |
-| Aerocraft Engineering | Engineering corporate website | [Live website](https://www.aerocraftengineering.com/) |
-| Deurco | Industrial website | [Live website](https://deurco.com/) |
 | The Parterre | Hospitality website | [Live website](https://theparterre.in/) |
 | Aakar Infras | Construction website | [Live website](https://aakarinfras.in/) |
 | Loombastic Studios | Creative e-commerce website | [Live website](https://loombasticstudios.com/) |
@@ -57,6 +53,31 @@ I bridge design and development to create responsive, visually refined and maint
 Sahana has a confirmed case study. Other website listings are showcases; detailed roles and technical stacks are documented where confirmed in the portfolio.
 
 Client source code remains private. Public showcases will contain only approved project materials or independently created examples.
+
+## Previous professional work — Aerocraft Engineering
+
+**Senior UI/UX Designer & Developer | Sep 2023 – Jun 2025**
+
+Contributed to website design, WordPress development and ongoing website operations across Aerocraft Engineering's project portfolio. My responsibilities included:
+
+- Designing responsive website interfaces and landing pages, and developing new websites from scratch where required.
+- Customising WordPress themes and page layouts using WPBakery Page Builder, HTML5, CSS3 and WordPress plugins.
+- Maintaining existing websites, implementing daily content and design updates, and resolving layout and functionality issues.
+- Supporting website performance optimisation, security maintenance and responsive cross-device testing.
+
+### Website projects
+
+| Project | Project focus | Explore |
+| --- | --- | --- |
+| Aerocraft Engineering | Engineering corporate website | [Website](https://www.aerocraftengineering.com/) |
+| Deurco | Industrial website | [Website](https://www.deurco.com/) |
+| RDAEP | Corporate website | [Website](https://www.rdaep.com/) |
+| Elyoku | Brand website | [Website](https://www.elyoku.com/) |
+| United-BIM | BIM services website | [Website](https://www.united-bim.com/) |
+| Aorbis | Product discovery website | [Website](https://www.aorbis.com/) |
+| PayApps | SaaS marketing website | [Website](https://www.payapps.ai/) |
+
+*These are previous employer projects, credited to Aerocraft Engineering and the relevant project owners. My responsibilities above describe my overall work across the portfolio; individual project scopes and current technology stacks may vary. No client source code or proprietary assets are included.*
 
 ## Previous professional work — Nichetech Computer Solutions
 
