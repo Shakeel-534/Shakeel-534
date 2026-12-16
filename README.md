@@ -35,20 +35,27 @@ I'm an independent web design and development professional, combining user-centr
 | Security & hosting | Wordfence · cPanel · DNS · SSL · Backups · Migration |
 | Workflow & AI | Git · GitHub · Vercel · OpenAI Codex · WPVibe MCP |
 
-## Selected work
+## Current professional work — Independent / Freelance
+
+**Senior WordPress Developer · Front-End Developer · UI/UX Designer | Jun 2025 – Present**
+
+Self-employed, working with clients on project-based freelance engagements, including full-time project assignments in Ahmedabad and remotely.
+
+My work includes responsive website design and development, Figma-to-WordPress implementation, custom WordPress layouts and reusable ACF sections, landing pages, website maintenance, and interactive website and application prototypes. Responsibilities and technologies vary by project.
 
 ### Website projects
 
 | Project | Project focus | Explore |
 | --- | --- | --- |
 | Sahana Systems | Enterprise WordPress rebuild, modular ACF sections and interactive UI | [Live website](https://www.sahanasystem.com/) |
+| Greenfields Real Estate | Real estate website | [Website](https://greenfieldsre.com.au/) |
 | BIM Services | Corporate website design and development | [Live website](https://bim-services.us) |
 | The Parterre | Hospitality website | [Live website](https://theparterre.in/) |
 | Aakar Infras | Construction website | [Live website](https://aakarinfras.in/) |
 | Loombastic Studios | Creative e-commerce website | [Live website](https://loombasticstudios.com/) |
 | Infosahay | Nonprofit and social impact website | [Live website](https://infosahay.in/) |
 
-**[Explore the complete portfolio — 12 website projects and 5 previous UI/UX projects →](https://github.com/Shakeel-534/portfolio)**
+**[Explore my detailed project portfolio →](https://github.com/Shakeel-534/portfolio)**
 
 ### Recent design & development prototypes
 
