@@ -4,29 +4,36 @@
 
 # Hi, I'm Shakeel Qureshi 👋
 
-**Senior UI/UX Designer · WordPress Developer · Front-end Developer**
+**Senior WordPress Developer · Front-End Developer · UI/UX Designer**
 
-Ahmedabad, India | 11+ years of professional experience
+Ahmedabad, Gujarat, India | 11+ years of overall professional experience
 
-I bridge design and development to create responsive, visually refined and maintainable digital experiences — from Figma prototypes to custom WordPress websites and interactive front-end interfaces.
+I'm an independent web design and development professional, combining user-centred design with practical WordPress and front-end development. I specialise in converting Figma designs into responsive websites, building reusable ACF-powered sections, customising WordPress themes and creating interactive digital experiences for corporate, e-commerce and SaaS projects.
 
-[Behance](https://www.behance.net/shakeelqureshi-ui-ux/) · [LinkedIn](https://in.linkedin.com/in/shakeel-qureshi-web-designer)
+**Open to full-time and part-time opportunities in Ahmedabad or remotely | Available within 7 days**
+
+[Complete GitHub portfolio](https://github.com/Shakeel-534/portfolio) · [Behance](https://www.behance.net/shakeelqureshi-ui-ux/) · [Figma portfolio](https://www.figma.com/design/ETwYfhoTU65hAwWTfEUqfh/All-project-Portfolio-Case-Study) · [LinkedIn](https://www.linkedin.com/in/shakeel-qureshi-web-designer/)
 
 ## What I do
 
-- **UI/UX design:** wireframes, responsive interfaces, design systems and interactive Figma prototypes.
-- **WordPress development:** custom child themes, ACF-powered reusable sections, Elementor and Gutenberg.
-- **Front-end development:** responsive layouts, accessible interfaces and HTML/CSS/JavaScript integration.
+- **WordPress development:** Figma-to-WordPress implementation, theme customisation, custom post types, Elementor Pro, ACF Pro, Gutenberg and WPBakery.
+- **Front-end development:** responsive HTML/CSS, Bootstrap, reusable layouts, cross-browser compatibility and JavaScript/jQuery integration.
+- **UI/UX design:** website, mobile app and dashboard interfaces, wireframes, design systems and interactive Figma prototypes.
 - **Creative development:** GSAP, ScrollTrigger, Lenis and Three.js-powered web experiences.
-- **Website optimisation:** performance tuning, SEO-friendly structure and cross-device testing.
+- **Website operations:** Core Web Vitals, SEO-friendly structure, security maintenance, backups, migrations, hosting and deployment.
+- **AI-assisted workflow:** OpenAI Codex and WPVibe MCP for development, debugging and productivity.
 
 ## My toolkit
 
-| Design | Front-end | WordPress & workflow |
-| --- | --- | --- |
-| Figma · Photoshop · Adobe XD | HTML5 · CSS3 · Bootstrap · Sass | WordPress · ACF · Elementor |
-| Wireframing · Prototyping | JavaScript · jQuery · CSS Grid | Gutenberg · PHP theme customisation |
-| Design systems · Responsive UI | GSAP · ScrollTrigger · Lenis · Three.js | Git · GitHub · Vercel |
+| Area | Tools & skills |
+| --- | --- |
+| WordPress | Elementor Pro · ACF Pro · Gutenberg · WPBakery · Avada · WooCommerce · Custom post types · Theme customisation |
+| Front-end | HTML5 · CSS3 · Bootstrap · Sass · CSS Grid · Flexbox · JavaScript/jQuery (basic) · PHP (basic) |
+| UI/UX | Figma · Photoshop · Adobe XD · Canva · Wireframing · Prototyping · Design systems |
+| Motion & interaction | GSAP · ScrollTrigger · Lenis · Three.js |
+| SEO & performance | Core Web Vitals · Rank Math · Yoast · WP Rocket · SpeedyCache · LiteSpeed Cache |
+| Security & hosting | Wordfence · cPanel · DNS · SSL · Backups · Migration |
+| Workflow & AI | Git · GitHub · Vercel · OpenAI Codex · WPVibe MCP |
 
 ## Selected work
 
@@ -61,9 +68,10 @@ Client source code remains private. Public showcases will contain only approved 
 Contributed to website design, WordPress development and ongoing website operations across Aerocraft Engineering's project portfolio. My responsibilities included:
 
 - Designing responsive website interfaces and landing pages, and developing new websites from scratch where required.
-- Customising WordPress themes and page layouts using WPBakery Page Builder, HTML5, CSS3 and WordPress plugins.
+- Customising WordPress themes and page layouts using WPBakery, Elementor Pro, ACF, HTML5, CSS3 and WordPress plugins.
 - Maintaining existing websites, implementing daily content and design updates, and resolving layout and functionality issues.
-- Supporting website performance optimisation, security maintenance and responsive cross-device testing.
+- Supporting website performance optimisation, security maintenance, hosting, deployments and responsive cross-device testing.
+- Designing responsive wireframes and interfaces for internal web applications and dashboards.
 
 ### Website projects
 
@@ -72,7 +80,7 @@ Contributed to website design, WordPress development and ongoing website operati
 | Aerocraft Engineering | Engineering corporate website | [Website](https://www.aerocraftengineering.com/) |
 | Deurco | Industrial website | [Website](https://www.deurco.com/) |
 | RDAEP | Corporate website | [Website](https://www.rdaep.com/) |
-| Elyoku | Brand website | [Website](https://www.elyoku.com/) |
+| Elyoku | WordPress e-commerce website for bathroom accessories | [Website](https://www.elyoku.com/) |
 | United-BIM | BIM services website | [Website](https://www.united-bim.com/) |
 | Aorbis | Product discovery website | [Website](https://www.aorbis.com/) |
 | PayApps | SaaS marketing website | [Website](https://www.payapps.ai/) |
@@ -81,7 +89,9 @@ Contributed to website design, WordPress development and ongoing website operati
 
 ## Previous professional work — Nichetech Computer Solutions
 
-**Senior Web Designer | Mobile App UI Design | Website Design | HTML/CSS Front-End Development**
+**Senior Web Designer | May 2019 – Aug 2023 & Dec 2016 – Aug 2018**
+
+Mobile app UI design · Website design · HTML/CSS front-end development
 
 Selected projects I contributed to while working at Nichetech Computer Solutions in Ahmedabad, India. These were collaborative employer and client projects, not independently owned products. My overall role involved mobile interface design, website design and front-end UI implementation.
 
@@ -122,8 +132,14 @@ Selected projects I contributed to while working at Nichetech Computer Solutions
 
 *Project participation is confirmed; detailed individual contributions and project-specific technology stacks are not specified here. The exact Gift Touch and Stock Trading App case study variants are pending confirmation. All project rights remain with their respective owners. No client source code or proprietary assets are included.*
 
+## Recognition & education
+
+- Performer of the Year (2020)
+- Job Well Done Award (2023, 2024)
+- B.Sc. Mathematics — Jiwaji University (2015)
+
 ## Let's connect
 
-I'm interested in opportunities involving UI/UX, WordPress and creative front-end development.
+I'm currently working independently and seeking long-term full-time or part-time opportunities in WordPress development, front-end development and UI/UX design in Ahmedabad or remotely.
 
-[View my Behance portfolio](https://www.behance.net/shakeelqureshi-ui-ux/) · [Connect on LinkedIn](https://in.linkedin.com/in/shakeel-qureshi-web-designer)
+[View my GitHub portfolio](https://github.com/Shakeel-534/portfolio) · [View my Behance portfolio](https://www.behance.net/shakeelqureshi-ui-ux/) · [Connect on LinkedIn](https://www.linkedin.com/in/shakeel-qureshi-web-designer/)
