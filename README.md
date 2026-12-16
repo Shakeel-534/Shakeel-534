@@ -58,6 +58,49 @@ Sahana has a confirmed case study. Other website listings are showcases; detaile
 
 Client source code remains private. Public showcases will contain only approved project materials or independently created examples.
 
+## Previous professional work — Nichetech Computer Solutions
+
+**Senior Web Designer | Mobile App UI Design | Website Design | HTML/CSS Front-End Development**
+
+Selected projects I contributed to while working at Nichetech Computer Solutions in Ahmedabad, India. These were collaborative employer and client projects, not independently owned products. My overall role involved mobile interface design, website design and front-end UI implementation.
+
+### Mobile application design
+
+| Project | Project focus | Explore |
+| --- | --- | --- |
+| Fantasyfist | Fantasy cricket app | [Employer case study](https://www.nichetechsolutions.com/fantasy-cricket-game-app) |
+| Osaka Kuwait | Restaurant food delivery app | [Employer case study](https://www.nichetechsolutions.com/food-delivery-app-for-restaurants) |
+| Matrubharti | Digital publishing community | [Employer case study](https://www.nichetechsolutions.com/matrubharti-technologies-pvt-ltd) |
+| Say Dil Se | Social greetings app | [Employer case study](https://www.nichetechsolutions.com/say-dil-se-llp) |
+| Stock Trading App | Trading and market information | [Employer case studies](https://www.nichetechsolutions.com/case-study) |
+| Restaurant Table Booking | Reservation app | [Employer case study](https://www.nichetechsolutions.com/food-and-beverages) |
+
+### Web application & dashboard design
+
+| Project | Project focus | Explore |
+| --- | --- | --- |
+| Kyra Solutions | Project management | [Employer case study](https://www.nichetechsolutions.com/project-management-system) |
+| Marcos Pizza | Restaurant management | [Employer case study](https://www.nichetechsolutions.com/restaurant-management-system) |
+| Litmus | IoT account and license management | [Employer case study](https://www.nichetechsolutions.com/iot-products-company) |
+| SmartOnSite | Field workforce management | [Employer case study](https://www.nichetechsolutions.com/index.php/business-and-service) |
+
+### Website design & front-end
+
+| Project | Project focus | Explore |
+| --- | --- | --- |
+| Gift Touch | Gifting website | [Employer case studies](https://www.nichetechsolutions.com/case-study) |
+| Halton NGO | Nonprofit website | [Employer case study](https://www.nichetechsolutions.com/ngo-content-management-system) |
+| Classic Blades | Museum supplies website | [Employer case study](https://www.nichetechsolutions.com/content-management-system-for-museum-supplies) |
+| Bela Patel | Dental care website | [Employer case study](https://www.nichetechsolutions.com/content-management-system-for-dental-care) |
+| Shuban Global | Import and export website | [Employer case study](https://www.nichetechsolutions.com/website-design-for-export-import-company) |
+| Multispan | Manufacturing website | [Employer case study](https://www.nichetechsolutions.com/content-management-website-for-manufacturing) |
+| Komatsu Forklift | Industrial equipment website | [Employer case study](https://www.nichetechsolutions.com/content-management-system-for-komatsu) |
+| Sandesh | News and media website | [Employer case study](https://www.nichetechsolutions.com/leading-news-media-company-in-gujarat) |
+
+[View Nichetech's public case study collection](https://www.nichetechsolutions.com/case-study)
+
+*Project participation is confirmed; detailed individual contributions and project-specific technology stacks are not specified here. The exact Gift Touch and Stock Trading App case study variants are pending confirmation. All project rights remain with their respective owners. No client source code or proprietary assets are included.*
+
 ## Let's connect
 
 I'm interested in opportunities involving UI/UX, WordPress and creative front-end development.
