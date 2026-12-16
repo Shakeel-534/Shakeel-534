@@ -37,7 +37,7 @@ I'm an independent web design and development professional, combining user-centr
 
 ## Current professional work — Independent / Freelance
 
-**Senior WordPress Developer · Front-End Developer · UI/UX Designer | Jun 2025 – Present**
+**Senior WordPress Developer · Front-End Developer · UI/UX Designer | Jul 2025 – Present**
 
 Self-employed, working with clients on project-based freelance engagements, including full-time project assignments in Ahmedabad and remotely.
 
